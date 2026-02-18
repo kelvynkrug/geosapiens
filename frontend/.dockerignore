@@ -1,0 +1,10 @@
+node_modules/
+dist/
+tests/
+.git
+.gitignore
+README.md
+*.test.tsx
+*.test.ts
+*.spec.tsx
+*.spec.ts
